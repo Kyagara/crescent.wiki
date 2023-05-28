@@ -6,7 +6,7 @@
 - `file_path`: Path to the executable. Optional if a profile was passed with `file_path` declared.
 - `--name`, `-n`: A name for the application. Must not contain spaces. Defaults to the executable name.
 - `--interpreter`, `-i`: Use if your application requires an interpreter like `python3`, `java`.
-- `--interpreter-args`: Arguments passe to the interpreter, for `java` for example: `--interpreter-args "-Xms2G -Xmx2G"`.
+- `--interpreter-args`: Arguments for the interpreter, for `java` for example: `--interpreter-args "-Xms2G -Xmx2G"`.
 - `--arguments`, `-a`: Arguments for the executable, for a Minecraft server it could be: `-a "--nogui"`
 
 As an example, a command to start a Minecraft server would look like this:
