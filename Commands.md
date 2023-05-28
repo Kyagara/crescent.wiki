@@ -1,7 +1,7 @@
 ## Available commands
 - `start`, `list`, `status`, `attach`, `log`, `send`, `signal`, `stop`, `kill`
 
-## Start
+### Start
 
 With `start` you can launch an application by passing the file path to your executable, optionally give it a custom name with `-n` (defaults to the file name), you can pass an interpreter with `-i`, for example, if you have a python project you can pass `-i python3`.Interpreter arguments can be added using `--interpreter-args "-Xms2G -Xmx2G"`. Arguments can be added using `-a`. Profiles can be passed with `-p <name/path>`, arguments will overwrite profile options.
 
