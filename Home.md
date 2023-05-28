@@ -1,6 +1,4 @@
-Welcome to the crescent wiki!
-
-> WIP!
+> Wiki WIP!
 
 ## Why?
 
@@ -9,3 +7,17 @@ I wanted to learn some Rust so I decided to create a tool similar to [PM2](https
 ### Should I use cres-
 
 Not for anything in production, game servers for friends for example shouldn't be a problem. crescent does not currently support auto restarts in case of a crash or something equivalent to `pm2 save` to start apps on system startup.
+
+## Installation:
+
+```bash
+cargo install crescent-cli
+```
+
+or
+
+```bash
+cargo install --git https://github.com/Kyagara/crescent
+```
+
+Applications files, profiles and any important file is located in crescent's main directory: `$HOME/.crescent/`.
