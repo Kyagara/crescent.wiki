@@ -8,7 +8,7 @@ My main focus with crescent is to support Linux, more specific Linux `aarch64` a
 
 > Core dependencies used in crescent do not support Windows.
 
-> I don't have a macOS machine to properly validate that everything works so I rely on just the results of the Github [Workflows](https://github.com/Kyagara/crescent/actions).
+> I don't have access to a macOS to properly validate that everything works so I rely on just the results of the Github [Workflows](https://github.com/Kyagara/crescent/actions).
 
 ## Testing
 
