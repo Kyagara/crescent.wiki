@@ -1,34 +1,50 @@
 ## Available commands
-- `start`, `list`, `status`, `attach`, `log`, `send`, `signal`, `stop`, `kill`
+`start`, `list`, `status`, `attach`, `log`, `send`, `signal`, `stop`, `kill`
 
 ### Start
 
-With `start` you can launch an application by passing the file path to your executable, optionally give it a custom name with `-n` (defaults to the file name), you can pass an interpreter with `-i`, for example, if you have a python project you can pass `-i python3`.Interpreter arguments can be added using `--interpreter-args "-Xms2G -Xmx2G"`. Arguments can be added using `-a`. Profiles can be passed with `-p <name/path>`, arguments will overwrite profile options.
+- `file_path`: Path to the executable. Optional if a profile was passed with `file_path` declared.
+- `--name`, `-n`: A name for the application. Must not contain spaces. Defaults to the executable name.
+- `--interpreter`, `-i`: Use if your application requires an interpreter like `python3`, `java`.
+- `--interpreter-args`: Arguments passe to the interpreter, for `java` for example: `--interpreter-args "-Xms2G -Xmx2G"`.
+- `--arguments`, `-a`: Arguments for the executable, for a Minecraft server it could be: `-a "--nogui"`
 
-> As an example, a command to start a Minecraft server would look like this: `cres start ./server.jar -i java --interpreter-args "-Xms2G -Xmx2G" -a "--nogui" -n fabric-server`.
+As an example, a command to start a Minecraft server would look like this:
 
-> Profiles can be made to turn the above command to just: `cres start -p fabric-server`.
+`cres start ./server.jar -i java --interpreter-args "-Xms2G -Xmx2G" -a "--nogui" -n fabric-server`
 
-## List
+Profiles can be made to turn the above command to just: `cres start -p fabric-server`.
 
-`list` the running applications.
+Learn more about profiles [here](https://github.com/Kyagara/crescent/wiki/Profiles).
 
-## Status
+### List
 
-`status` prints information about an application.
+Lists the running applications, with the application's name, the crescent process and subprocess PID, cwd and uptime.
 
-## Attach
+### Status
+
+- `name`
+
+Prints information about the application.
+
+### Attach
+
+- `name`
 
 `attach` to an application, which let's you watch logs in realtime and send commands.
 
-## Log
+### Log
 
-`log` prints an application's log file, you can specify the amount of lines with `-l` (defaults to 200). You can watch the file by adding `-f` flag, which will print new lines as they are added to the file.
+- `application_name`
+- `--lines`, `-l`: Number of lines to print.
+- `--follow`, `-f`: Watches the applications log file, printing any new lines written to it.
 
-## Send
+Prints the application's log file.
+
+### Send
 
 `send` a command to the provided application.
 
-## Signal, Stop, Kill
+### Signal, Stop, Kill
 
 `kill` (SIGKILL), `stop` (SIGTERM) or `signal <app> <sig>` to send a signal to an application.
