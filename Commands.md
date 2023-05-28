@@ -31,11 +31,11 @@ Prints information about the application.
 
 - `name`
 
-`attach` to an application, which let's you watch logs in realtime and send commands.
+Attaches to the application, letting you watch logs in realtime, send commands and see some process resources usage.
 
 ### Log
 
-- `application_name`
+- `name`
 - `--lines`, `-l`: Number of lines to print.
 - `--follow`, `-f`: Watches the applications log file, printing any new lines written to it.
 
@@ -43,8 +43,15 @@ Prints the application's log file.
 
 ### Send
 
-`send` a command to the provided application.
+- `name`
+- `command`: The command to send. Use quotes `""` if the command contains spaces.
+
+Sends a command to the provided application.
 
 ### Signal, Stop, Kill
 
-`kill` (SIGKILL), `stop` (SIGTERM) or `signal <app> <sig>` to send a signal to an application.
+- `name`
+
+These commands sends a system signal to the application's process.
+
+`signal` requires an additional argument, `signal`.
