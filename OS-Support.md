@@ -9,3 +9,13 @@ My main focus with crescent is to support Linux, more specific Linux `aarch64` a
 > Core dependencies used in crescent do not support Windows.
 
 > I don't have a macOS machine to properly validate that everything works so I rely on just the results of the Github [Workflows](https://github.com/Kyagara/crescent/actions).
+
+## Testing
+
+A simple [cross](https://github.com/cross-rs/cross) configuration file is provided for testing different architectures, it simply installs `python3-minimal` before building as python is necessary to run `long_running_service`.
+
+```bash
+cross test --target aarch64-unknown-linux-gnu
+```
+
+> If you see permission errors when running tests, you can try setting the flag `CROSS_ROOTLESS_CONTAINER_ENGINE=1`.
