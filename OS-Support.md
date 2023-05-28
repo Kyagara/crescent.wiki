@@ -1,5 +1,3 @@
-## OS Support:
-
 My main focus with crescent is to support Linux, more specific Linux `aarch64` and `x86_64`.
 
 -   Linux `x86_64` - Built and tested.
