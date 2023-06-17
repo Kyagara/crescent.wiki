@@ -6,7 +6,9 @@ I wanted to learn some Rust so I decided to create a tool similar to [PM2](https
 
 ### Should I use crescent?
 
-Not for anything in production, game servers for friends for example shouldn't be a problem. crescent does not currently support auto restarts in case of a crash or something equivalent to `pm2 save` to start apps on system startup.
+I had no issues running some services for weeks, but that speaks more of the service rather than crescent.
+
+My recommendation is to not use it in production, crescent does not currently support auto restarts in case of a crash or something equivalent to `pm2 save` to start apps on system startup.
 
 ## Installation:
 
