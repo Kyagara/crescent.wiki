@@ -1,5 +1,5 @@
 ## Available commands
-`start`, `list`, `status`, `attach`, `log`, `send`, `signal`, `stop`, `kill`
+`start`, `list`, `status`, `attach`, `log`, `send`, `signal`, `stop`, `kill`, `profile`
 
 ### Start
 
@@ -48,10 +48,16 @@ Prints the application's log file.
 
 Sends a command to the provided application.
 
+### Profile
+
+- `name`: Profile name.
+
+Prints the contents of the profile.
+
 ### Signal, Stop, Kill
 
 - `name`
 
-These commands sends a system signal to the application's process.
+These commands sends a system signal to the application's process. Stop will try to use a stop_command set in a profile, if one wasn't defined, it will send a SIGTERM to the subprocess, you can also use `--force`/`-f` to bypass the verification and just send the signal
 
 `signal` requires an additional argument, `signal`.
