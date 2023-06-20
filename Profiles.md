@@ -1,6 +1,7 @@
 Profiles can be created to avoid typing really long commands, some default profiles are provided when you install crescent with `cargo`. You can find them [here](https://github.com/Kyagara/crescent/tree/main/profiles).
 
 > Profiles must be stored in crescent's main directory in the `json` format.
+
 > All fields are optional.
 
 Fields:
